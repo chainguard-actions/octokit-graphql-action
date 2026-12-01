@@ -4,8 +4,13 @@
   "version": "v2.3.3",
   "commit_sha": "f7836e89a7e5bac63911bbe9653c21147b3d9bc3",
   "url": "https://github.com/octokit/graphql-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/octokit/graphql-action/v2.3.3/sha256-0bcd1ff4f2f281573dfde3a2f64f61a31e16547b4db4b6938400d8b45828b79c.tar.gz",
+    "sha256": "0bcd1ff4f2f281573dfde3a2f64f61a31e16547b4db4b6938400d8b45828b79c",
+    "size_bytes": 521725
+  }
 }
